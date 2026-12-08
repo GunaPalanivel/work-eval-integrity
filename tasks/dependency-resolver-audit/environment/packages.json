@@ -1,0 +1,38 @@
+{
+  "libcore": {
+    "1.1.0": {"deps": []},
+    "1.2.0": {"deps": []},
+    "1.3.0": {"deps": []},
+    "1.4.0": {"deps": []},
+    "1.5.0": {"deps": []},
+    "1.6.0": {"deps": []},
+    "1.9.1": {"deps": []}
+  },
+  "libutil": {
+    "1.3.0": {"deps": []},
+    "1.3.5": {"deps": []},
+    "1.4.0a1": {"deps": []},
+    "1.4.0": {"deps": []},
+    "1.5.0": {"deps": []},
+    "1.9.0": {"deps": []}
+  },
+  "liblogger": {
+    "2.0.0": {"deps": []},
+    "2.1.0": {"deps": []}
+  },
+  "libhttp": {
+    "1.0.0": {"deps": ["liblogger>=2.0"]},
+    "1.1.0": {"deps": ["liblogger>=2.0"]}
+  },
+  "webapp": {
+    "3.0.0": {"deps": ["libhttp>=1.0", "libcore>=1.2"]},
+    "3.1.0": {"deps": ["libhttp>=1.1", "libcore>=1.2", "libutil>=1.3"]}
+  },
+  "dbclient": {
+    "1.0.0": {"deps": ["liblogger>=2.0"]},
+    "1.5.0": {"deps": ["liblogger>=2.0", "libutil>=1.3"]}
+  },
+  "background-worker": {
+    "1.0.0": {"deps": ["dbclient>=1.0", "libcore>=1.1"]}
+  }
+}

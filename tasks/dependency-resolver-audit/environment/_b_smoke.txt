@@ -1,0 +1,5 @@
+dbclient==1.0.0
+libcore==1.2.0
+libhttp==1.0.0
+liblogger==2.0.0
+webapp==3.0.0

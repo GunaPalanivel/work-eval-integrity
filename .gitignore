@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.cursor/
+.idea/
+
+# Node
+node_modules/
+
+# Harbor
+jobs/
+datasets/
+.review/

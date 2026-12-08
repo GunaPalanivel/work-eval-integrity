@@ -1,0 +1,28 @@
+{
+  "advisories": [
+    {
+      "id": "OSV-2306-3001",
+      "summary": "Exclusive fixed bound at an explicit post-zero release",
+      "affected": [
+        {
+          "package": {"ecosystem": "PyPI", "name": "postzero-alpha"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "2.0.post0"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-2306-3002",
+      "summary": "Inclusive last_affected bound at a bare release below an explicit post-zero component",
+      "affected": [
+        {
+          "package": {"ecosystem": "PyPI", "name": "postzero-beta"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"last_affected": "3.0"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

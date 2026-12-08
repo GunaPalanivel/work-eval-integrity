@@ -1,0 +1,46 @@
+{
+  "determinations": [
+    {
+      "record_id": "rec-s001",
+      "disposition": "eligible",
+      "governing_hold": null,
+      "retention_class": "FIN"
+    },
+    {
+      "record_id": "rec-s002",
+      "disposition": "retain",
+      "governing_hold": null,
+      "retention_class": "FIN"
+    },
+    {
+      "record_id": "rec-s003",
+      "disposition": "retain",
+      "governing_hold": null,
+      "retention_class": "FIN"
+    },
+    {
+      "record_id": "rec-s004",
+      "disposition": "eligible",
+      "governing_hold": null,
+      "retention_class": "FIN"
+    },
+    {
+      "record_id": "rec-s005",
+      "disposition": "retain",
+      "governing_hold": "B-002",
+      "retention_class": "FIN"
+    },
+    {
+      "record_id": "rec-s006",
+      "disposition": "retain",
+      "governing_hold": null,
+      "retention_class": "HR"
+    },
+    {
+      "record_id": "rec-s008",
+      "disposition": "eligible",
+      "governing_hold": null,
+      "retention_class": "HR"
+    }
+  ]
+}

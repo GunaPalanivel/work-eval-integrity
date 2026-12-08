@@ -1,0 +1,20 @@
+{
+  "accruals": [
+    {
+      "trade_id": "S1",
+      "accrued_interest": "11250.000000"
+    },
+    {
+      "trade_id": "S2",
+      "accrued_interest": "2388.392857"
+    },
+    {
+      "trade_id": "S3",
+      "accrued_interest": "2520.547945"
+    },
+    {
+      "trade_id": "S4",
+      "accrued_interest": "1483.516484"
+    }
+  ]
+}

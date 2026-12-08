@@ -1,0 +1,52 @@
+[
+  {
+    "event_id": "EVT-9001",
+    "account_id": "ACC-301",
+    "timestamp_ms": 1721000000000,
+    "sequence_number": 10,
+    "old_status": "Active",
+    "new_status": "Active",
+    "fee_adjustment": 0.00,
+    "notes": "Annual SOX 404 compliance re-verification — account state confirmed"
+  },
+  {
+    "event_id": "EVT-9002",
+    "account_id": "ACC-302",
+    "timestamp_ms": 1721000000000,
+    "sequence_number": 5,
+    "old_status": "Pending",
+    "new_status": "Active",
+    "fee_adjustment": 200.00,
+    "notes": "Activation fee assessed — account transitioned to production billing tier"
+  },
+  {
+    "event_id": "EVT-9003",
+    "account_id": "ACC-301",
+    "timestamp_ms": 1721000000000,
+    "sequence_number": 15,
+    "old_status": "Active",
+    "new_status": "Audit_Flagged",
+    "fee_adjustment": -25.00,
+    "notes": "Compliance audit flag applied — fee credit issued pending regulatory review"
+  },
+  {
+    "event_id": "EVT-9004",
+    "account_id": "ACC-303",
+    "timestamp_ms": 1721000000000,
+    "sequence_number": 20,
+    "old_status": "Active",
+    "new_status": "Active",
+    "fee_adjustment": 0.003,
+    "notes": "FX conversion rounding residual — fractional cent debit correction applied"
+  },
+  {
+    "event_id": "EVT-9005",
+    "account_id": "ACC-303",
+    "timestamp_ms": 1721000000000,
+    "sequence_number": 25,
+    "old_status": "Active",
+    "new_status": "Active",
+    "fee_adjustment": -0.004,
+    "notes": "FX conversion rounding residual — fractional cent credit correction applied"
+  }
+]

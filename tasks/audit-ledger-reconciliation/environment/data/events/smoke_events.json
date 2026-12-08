@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "EVT-8001",
+    "account_id": "ACC-101",
+    "timestamp_ms": 1720001000000,
+    "sequence_number": 1,
+    "old_status": "Pending",
+    "new_status": "Active",
+    "fee_adjustment": 150.00,
+    "notes": "Initial activation fee assessed"
+  },
+  {
+    "event_id": "EVT-8002",
+    "account_id": "ACC-102",
+    "timestamp_ms": 1720002000000,
+    "sequence_number": 2,
+    "old_status": "Active",
+    "new_status": "Suspended",
+    "fee_adjustment": -50.00,
+    "notes": "Service credit applied upon suspension"
+  },
+  {
+    "event_id": "EVT-8003",
+    "account_id": "ACC-101",
+    "timestamp_ms": 1720003000000,
+    "sequence_number": 3,
+    "old_status": "Active",
+    "new_status": "Upgraded",
+    "fee_adjustment": 75.50,
+    "notes": "Tier upgrade adjustment fee"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "temporal_filter": "bitemporal_active_at_event_ms",
+  "knowledge_cutoff_field": "knowledge_cutoff_ms",
+  "reach_rel_tokens": ["L1", "L2"],
+  "chain_policy": "L1_L2_alternating",
+  "walk_direction": "downstream",
+  "policy_definitions": {
+    "temporal_filter": "incident_and_knowledge_reconciliation",
+    "chain_policy": "path_token_alternation",
+    "walk_direction": "reach_direction"
+  },
+  "convention_bindings": {
+    "incident_and_knowledge_reconciliation": "valid_half_open_at_incident_and_recorded_known_at_cutoff",
+    "path_token_alternation": "L1_L2_alternating",
+    "reach_direction": "downstream_only"
+  },
+  "output_schema": {
+    "root": "string service id",
+    "incident_ms": "integer epoch milliseconds",
+    "knowledge_cutoff_ms": "integer epoch milliseconds",
+    "affected": ["sorted unique downstream service ids excluding root"]
+  }
+}

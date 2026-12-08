@@ -1,0 +1,28 @@
+{
+  "advisories": [
+    {
+      "id": "OSV-ECO-0001",
+      "summary": "Path traversal in the sharedlib archive reader",
+      "affected": [
+        {
+          "package": {"ecosystem": "PyPI", "name": "sharedlib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "10.0"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-ECO-0002",
+      "summary": "Unused npm advisory for a different package",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "otherlib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"fixed": "2.0.0"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

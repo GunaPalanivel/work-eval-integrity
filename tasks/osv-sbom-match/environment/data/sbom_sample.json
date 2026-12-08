@@ -1,0 +1,13 @@
+{
+  "build": "checkout-service-2301",
+  "components": [
+    {"name": "left-pad", "ecosystem": "npm", "version": "1.2.3"},
+    {"name": "lodash", "ecosystem": "npm", "version": "4.7.9"},
+    {"name": "minimist", "ecosystem": "npm", "version": "0.2.1"},
+    {"name": "serialize-js", "ecosystem": "npm", "version": "2.0.0"},
+    {"name": "tar-stream", "ecosystem": "npm", "version": "1.6.2"},
+    {"name": "ws", "ecosystem": "npm", "version": "6.2.1"},
+    {"name": "axios", "ecosystem": "npm", "version": "0.9.0"},
+    {"name": "glob-parent", "ecosystem": "npm", "version": "5.1.1"}
+  ]
+}

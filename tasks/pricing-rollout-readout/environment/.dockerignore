@@ -1,0 +1,10 @@
+.git
+**/.git
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.pytest_cache
+**/solution
+**/tests
+**/.idea
+.DS_Store

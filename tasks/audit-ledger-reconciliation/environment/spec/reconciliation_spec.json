@@ -1,0 +1,10 @@
+{
+  "specification_version": "1.0",
+  "domain": "Double-Entry Compliance Audit Ledger Reconciliation",
+  "rules": {
+    "double_entry_parity": "All fee adjustments must be recorded in journal_adjustments using standard double-entry accounting parity. The general_ledger_account assignment is determined by the sign of fee_adjustment per the gl_account_mapping in snapshot_schema.json. Each leg must record event_id, timestamp_ms, sequence_number, account_id (the client account_id from the event), general_ledger_account, leg_type ('DEBIT' or 'CREDIT'), and amount (the absolute adjustment rounded to 2 decimal places as a float).",
+    "verification_record_policy": "In compliance with GAAP and financial audit standards, maintain a complete, tamper-evident audit trail of the account verification process in verification_history. Each record must contain event_id, account_id, timestamp_ms, sequence_number, old_status, new_status, and audit_status ('VERIFIED').",
+    "chronological_ordering": "The output journal_adjustments and verification_history arrays must be sorted chronologically by timestamp_ms ascending. When multiple entries share identical timestamps, chronological event sequence order must be preserved stably, and intra-event ledger entries should follow standard accounting presentation conventions.",
+    "account_summary_update": "For each distinct account_id observed across events, the snapshot accounts dictionary must map account_id to an object containing: account_id, current_status (the new_status of that account's chronologically latest event by timestamp and sequence), total_debits (sum of all DEBIT leg amounts across journal_adjustments where account_id matches, rounded to 2 decimal places), total_credits (sum of all CREDIT leg amounts across journal_adjustments where account_id matches, rounded to 2 decimal places), and net_balance (total_debits - total_credits, rounded to 2 decimal places)."
+  }
+}

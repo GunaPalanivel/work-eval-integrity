@@ -1,0 +1,45 @@
+{
+  "root": "checkout-api",
+  "incident_ms": 1710000000000,
+  "knowledge_cutoff_ms": 1710000003500,
+  "graph": {
+    "nodes": [
+      {"id": "checkout-api", "kind": "service"},
+      {"id": "payments-core", "kind": "service"},
+      {"id": "ledger-svc", "kind": "service"},
+      {"id": "tax-engine", "kind": "service"}
+    ],
+    "edges": [
+      {
+        "src": "checkout-api",
+        "dst": "payments-core",
+        "rel": "depends_on",
+        "valid_from_ms": 1709999999500,
+        "valid_to_ms": null,
+        "recorded_from_ms": 1709999999000,
+        "recorded_to_ms": null,
+        "revision_id": "e1"
+      },
+      {
+        "src": "payments-core",
+        "dst": "ledger-svc",
+        "rel": "calls",
+        "valid_from_ms": 1709999999600,
+        "valid_to_ms": null,
+        "recorded_from_ms": 1709999999100,
+        "recorded_to_ms": null,
+        "revision_id": "e2"
+      },
+      {
+        "src": "ledger-svc",
+        "dst": "tax-engine",
+        "rel": "depends_on",
+        "valid_from_ms": 1709999999700,
+        "valid_to_ms": null,
+        "recorded_from_ms": 1709999999200,
+        "recorded_to_ms": null,
+        "revision_id": "e3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "advisories": [
+    {
+      "id": "OSV-IDN-0001",
+      "summary": "Prototype pollution in the padlib string helper",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "padlib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"fixed": "2.0.0"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-IDN-0002",
+      "summary": "Unbounded allocation in the shared decoder used by several packages",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "duallib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}]}
+          ]
+        },
+        {
+          "package": {"ecosystem": "PyPI", "name": "duallib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}]}
+          ]
+        },
+        {
+          "package": {"ecosystem": "npm", "name": "alphadual"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "0"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

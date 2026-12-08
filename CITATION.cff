@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Work Eval Integrity, please cite it as below."
+title: "Work Eval Integrity"
+type: dataset
+abstract: "Harbor agent tasks that cleared a shared oracle, nop, and valid-failure difficulty screen."
+authors:
+  - family-names: Palanivel
+    given-names: Guna
+    email: gp5901@srmist.edu.in
+license: Apache-2.0
+repository-code: https://github.com/GunaPalanivel/work-eval-integrity
+keywords:
+  - agents
+  - harbor
+  - evaluation
+  - benchmark

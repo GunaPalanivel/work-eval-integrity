@@ -1,0 +1,61 @@
+# Harbor dataset manifest
+# Add tasks using: harbor dataset add
+# Publish using: harbor publish
+
+[dataset]
+name = "gunapalanivel/work-eval-integrity"
+description = "Harbor agent tasks that cleared a shared oracle, nop, and valid-failure difficulty screen."
+keywords = [ "agents", "harbor", "evaluation",]
+[[dataset.authors]]
+name = "GunaPalanivel"
+email = "gp5901@srmist.edu.in"
+
+
+[[tasks]]
+name = "gunapalanivel/fix-gae-bootstrap"
+digest = "sha256:cf51e617c31824764b802e1cc7b8dbd27e45a88d329e23d3a39b22ee0e91efdc"
+
+[[tasks]]
+name = "gunapalanivel/software-rasterizer"
+digest = "sha256:0653685edb81d5ee0ab2a9853faff003bfce297ce6c66e0f1a1e96b5308ec95a"
+
+[[tasks]]
+name = "gunapalanivel/dependency-resolver-audit"
+digest = "sha256:f0eb8f52e44a1ee54aa80382d3048447aa5dacbf481d1e37bd376ef686dd20b0"
+
+[[tasks]]
+name = "gunapalanivel/graph-impact-reach"
+digest = "sha256:6f3c90dcaef67ea51c7d27368ad695c38b0f99fb9aad58009f3fcbce0dc3b754"
+
+[[tasks]]
+name = "gunapalanivel/audit-ledger-reconciliation"
+digest = "sha256:906c6b3202a411f362fa4360f32a589c129b164b7a68c2d3a00f7bcf4e334466"
+
+[[tasks]]
+name = "gunapalanivel/sft-pack-repair"
+digest = "sha256:645679c6a2a7c201535ea497f588f4c4f9682a39bc5babfacdccd6c9b896191c"
+
+[[tasks]]
+name = "gunapalanivel/desk-accrual"
+digest = "sha256:6695ddb0f1747c68d4a682308ef431eb60dfde94a5c4111a4cb302dd2ef07a96"
+
+[[tasks]]
+name = "gunapalanivel/mediaflow-review"
+digest = "sha256:33b8a346053f2df84bf137307dd8f9e8ee547a5a69e6a0cc8d154b746ed95659"
+
+[[tasks]]
+name = "gunapalanivel/deadlock-semantics"
+digest = "sha256:058fb4c0114918867f2615072e1ea0ba6c05da600dc5eaf613a5b0524b07a1f7"
+
+[[tasks]]
+name = "gunapalanivel/osv-sbom-match"
+digest = "sha256:7d026bebfca036cbd9d1af9f137d9559a3aa75615328df17bad35e83a10dc16e"
+
+[[tasks]]
+name = "gunapalanivel/pricing-rollout-readout"
+digest = "sha256:704c4f5308db8fbfa6d0b0d70fb0abf46d84a7e62f2025c97940eb8151bd3268"
+
+[[tasks]]
+name = "gunapalanivel/item-family-resolver"
+digest = "sha256:98f625f5e3f7087555b38b8bb054101c8bb28b7b00735301cce89cab07e68ef5"
+

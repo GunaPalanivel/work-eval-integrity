@@ -1,0 +1,22 @@
+{
+  "viewport": {
+    "width": 512,
+    "height": 512
+  },
+  "rendering": {
+    "light_direction": [1.0, 1.0, -1.0],
+    "ambient": 0.2,
+    "diffuse": 0.8,
+    "clear_color": [0, 0, 0],
+    "z_buffer_init": 1.0,
+    "depth_test": "less"
+  },
+  "camera": {
+    "eye": [0.35, 0.11, 0.32],
+    "target": [0.15, 0.0, -0.45],
+    "up": [0.0, 1.0, 0.0],
+    "fov": 64.0,
+    "near": 0.22,
+    "far": 3.5
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "findings": [
+    {
+      "advisory": "OSV-2301-0001",
+      "ecosystem": "npm",
+      "package": "left-pad",
+      "version": "1.2.3"
+    },
+    {
+      "advisory": "OSV-2301-0003",
+      "ecosystem": "npm",
+      "package": "minimist",
+      "version": "0.2.1"
+    },
+    {
+      "advisory": "OSV-2301-0004",
+      "ecosystem": "npm",
+      "package": "ws",
+      "version": "6.2.1"
+    },
+    {
+      "advisory": "OSV-2301-0008",
+      "ecosystem": "npm",
+      "package": "left-pad",
+      "version": "1.2.3"
+    }
+  ],
+  "summary": {
+    "affected_components": 3,
+    "components_scanned": 8,
+    "findings": 4
+  }
+}

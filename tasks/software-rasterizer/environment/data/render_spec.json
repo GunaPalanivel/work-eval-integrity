@@ -1,0 +1,23 @@
+{
+  "coordinate_system": "satellite_engine_v1",
+  "frustum_plane_count": 6,
+  "clip_space": "homogeneous_pre_divide",
+  "boundary_coefficients": [
+    [1, 0, 0, 1],
+    [-1, 0, 0, 1],
+    [0, 1, 0, 1],
+    [0, -1, 0, 1],
+    [0, 0, 1, 1],
+    [0, 0, -1, 1]
+  ],
+  "ndc_depth_range": [0.0, 1.0],
+  "ndc_y_direction": "down",
+  "depth_storage": "linear_ndc_z",
+  "texture_sample_origin": "texel_center",
+  "texture_v_axis": "flip",
+  "vertex_attribute_layout": "clip_pos_plus_uv",
+  "clip_position_interpolation": "linear_in_edge_parameter_t",
+  "clip_uv_carry": "perspective_correct_homogeneous",
+  "raster_attribute_interpolation": "perspective_correct_barycentric",
+  "raster_attribute_interpolation_note": "Raster attribute reconstruction must be consistent for clipped and unclipped triangles."
+}

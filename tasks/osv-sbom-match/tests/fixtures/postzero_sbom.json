@@ -1,0 +1,7 @@
+{
+  "build": "postzero-probe-2306",
+  "components": [
+    {"name": "postzero-alpha", "ecosystem": "PyPI", "version": "2.0"},
+    {"name": "postzero-beta", "ecosystem": "PyPI", "version": "3.0.post0"}
+  ]
+}

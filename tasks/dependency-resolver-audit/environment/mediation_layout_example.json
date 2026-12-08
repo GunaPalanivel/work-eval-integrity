@@ -1,0 +1,14 @@
+{
+  "roots": [
+    {"name": "parent_near", "depth": 0},
+    {"name": "parent_far", "depth": 0}
+  ],
+  "paths": [
+    {"package": "parent_near", "depth": 0},
+    {"package": "libx", "depth": 1, "via": "parent_near"},
+    {"package": "parent_far", "depth": 0},
+    {"package": "middleman", "depth": 1, "via": "parent_far"},
+    {"package": "libx", "depth": 2, "via": "middleman"}
+  ],
+  "note": "Layout illustration only. Depth is hops from a root in requirements.in."
+}

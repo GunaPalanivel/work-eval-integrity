@@ -1,0 +1,7 @@
+{
+  "build": "semver-corner-cases",
+  "components": [
+    {"name": "nlib", "ecosystem": "npm", "version": "1.0.0-9"},
+    {"name": "blib", "ecosystem": "npm", "version": "1.2.3+abc"}
+  ]
+}

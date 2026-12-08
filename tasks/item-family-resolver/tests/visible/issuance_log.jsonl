@@ -1,0 +1,6 @@
+{"issued_at": "2020-01-01T00:00:00Z", "effective_from": "2020-01-01T00:00:00Z", "class_id": "FIN", "retain_days": 400}
+{"issued_at": "2020-01-01T00:00:00Z", "effective_from": "2020-01-01T00:00:00Z", "class_id": "HR", "retain_days": 900}
+{"issued_at": "2021-03-01T00:00:00Z", "effective_from": "2020-06-01T00:00:00Z", "class_id": "FIN", "retain_days": 500}
+{"issued_at": "2021-09-01T00:00:00Z", "effective_from": "2020-06-01T00:00:00Z", "class_id": "FIN", "retain_days": 365}
+{"issued_at": "2022-03-01T00:00:00Z", "effective_from": "2022-03-01T00:00:00Z", "hold_id": "H-101", "custodian": "lee", "matter": "M-17"}
+{"issued_at": "2022-03-01T00:00:00Z", "effective_from": "2022-03-01T00:00:00Z", "hold_id": "B-002", "custodian": "lee", "matter": "M-17"}

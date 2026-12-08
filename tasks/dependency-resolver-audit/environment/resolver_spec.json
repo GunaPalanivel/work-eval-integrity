@@ -1,0 +1,11 @@
+{
+  "resolver_name": "Internal-Maven-Lite",
+  "version": "3.1",
+  "version_semantics": "pep440",
+  "mediation_policy": "nearest_path_wins",
+  "selection_policy": "minimum_compatible_under_winning_constraint",
+  "constraint_propagation": "active_winning_path_only",
+  "version_rebinding": "on_mediation_change",
+  "same_depth_tie_break": "earliest_bfs_discovery_wins",
+  "same_depth_tie_break_note": "Among constraints at the winning minimum depth, the constraint discovered first in breadth-first traversal wins. requirements.in line order alone does not break ties."
+}

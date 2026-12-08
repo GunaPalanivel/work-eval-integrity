@@ -1,0 +1,14 @@
+{
+  "build": "billing-worker-2305",
+  "components": [
+    {"name": "alpha-lib", "ecosystem": "npm", "version": "2.0.0"},
+    {"name": "beta-lib", "ecosystem": "npm", "version": "2.0.1"},
+    {"name": "gamma-lib", "ecosystem": "npm", "version": "1.5.0"},
+    {"name": "delta-lib", "ecosystem": "npm", "version": "2.3.0"},
+    {"name": "epsilon-lib", "ecosystem": "npm", "version": "1.1.0"},
+    {"name": "theta-lib", "ecosystem": "npm", "version": "2.5.0"},
+    {"name": "iota-lib", "ecosystem": "npm", "version": "1.2.0"},
+    {"name": "kappa-lib", "ecosystem": "npm", "version": "1.9.9"},
+    {"name": "lambda-lib", "ecosystem": "npm", "version": "2.0.0"}
+  ]
+}

@@ -1,0 +1,20 @@
+# Build metadata (not copied into image)
+Dockerfile
+.dockerignore
+
+# Python / test cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Scratch / local dev (never bake)
+_local_app/
+*.tmp

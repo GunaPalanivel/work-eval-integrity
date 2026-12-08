@@ -1,0 +1,23 @@
+{
+  "build": "platform-api-2304",
+  "components": [
+    {"name": "requests", "ecosystem": "PyPI", "version": "2.9.0"},
+    {"name": "urllib3", "ecosystem": "PyPI", "version": "1.26.0rc1"},
+    {"name": "django", "ecosystem": "PyPI", "version": "2.0"},
+    {"name": "flask", "ecosystem": "PyPI", "version": "2.0.post1"},
+    {"name": "jinja2", "ecosystem": "PyPI", "version": "3.0.dev1"},
+    {"name": "boto3", "ecosystem": "PyPI", "version": "3.1.post1"},
+    {"name": "pyyaml", "ecosystem": "PyPI", "version": "5.4"},
+    {"name": "cryptography", "ecosystem": "PyPI", "version": "1!2.0"},
+    {"name": "localpkg", "ecosystem": "PyPI", "version": "1.0+abc"},
+    {"name": "localnum", "ecosystem": "PyPI", "version": "1.0+abc"},
+    {"name": "localmore", "ecosystem": "PyPI", "version": "1.0+abc.1"},
+    {"name": "zeropad", "ecosystem": "PyPI", "version": "4.0"},
+    {"name": "openssl", "ecosystem": "Debian", "version": "1.0~rc1"},
+    {"name": "curl", "ecosystem": "Debian", "version": "7.6-2"},
+    {"name": "bash", "ecosystem": "Debian", "version": "1:4.2"},
+    {"name": "zlib", "ecosystem": "Debian", "version": "1.10"},
+    {"name": "nginx", "ecosystem": "Debian", "version": "1.0a"},
+    {"name": "left-pad", "ecosystem": "npm", "version": "1.2.3"}
+  ]
+}

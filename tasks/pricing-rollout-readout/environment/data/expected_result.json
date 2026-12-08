@@ -1,0 +1,60 @@
+{
+  "data_quality": {
+    "duplicate_orders_dropped": 15,
+    "orders_outside_window_dropped": 16
+  },
+  "markets": {
+    "br": {
+      "control": {
+        "revenue_per_user_usd": 1.007468,
+        "users": 650
+      },
+      "lift_usd": -0.094161,
+      "treatment": {
+        "revenue_per_user_usd": 0.913307,
+        "users": 650
+      }
+    },
+    "de": {
+      "control": {
+        "revenue_per_user_usd": 12.032555,
+        "users": 550
+      },
+      "lift_usd": 1.941192,
+      "treatment": {
+        "revenue_per_user_usd": 13.973747,
+        "users": 550
+      }
+    },
+    "in": {
+      "control": {
+        "revenue_per_user_usd": 0.605082,
+        "users": 600
+      },
+      "lift_usd": 0.076869,
+      "treatment": {
+        "revenue_per_user_usd": 0.681951,
+        "users": 600
+      }
+    },
+    "us": {
+      "control": {
+        "revenue_per_user_usd": 21.592914,
+        "users": 700
+      },
+      "lift_usd": -0.092271,
+      "treatment": {
+        "revenue_per_user_usd": 21.500643,
+        "users": 700
+      }
+    }
+  },
+  "overall": {
+    "control_users": 2500,
+    "lift_usd": 0.395193,
+    "p_value": 0.607371,
+    "significant_at_0.05": false,
+    "standard_error": 0.769111,
+    "treatment_users": 2500
+  }
+}

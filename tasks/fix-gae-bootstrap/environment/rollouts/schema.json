@@ -1,0 +1,16 @@
+{
+  "description": "Rollout shard format for GAE recomputation.",
+  "fields": {
+    "rewards": "float array, length T",
+    "values": "float array, length T+1",
+    "terminated": "bool array, length T",
+    "truncated": "bool array, length T"
+  },
+  "rules": [
+    "terminated and truncated must not both be true on the same step",
+    "a shard may concatenate multiple trajectory segments",
+    "each segment end has exactly one of terminated or truncated true",
+    "truncation flags time-limit boundaries; terminated flags MDP episode end (Gymnasium semantics)",
+    "offline concatenated-shard replay uses the flag layout illustrated in replay_contract_example.json"
+  ]
+}

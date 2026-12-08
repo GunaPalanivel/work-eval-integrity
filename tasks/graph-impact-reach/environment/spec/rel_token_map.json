@@ -1,0 +1,7 @@
+{
+  "L1": "depends_on",
+  "L2": "calls",
+  "L3": "observes",
+  "L4": "peer_of",
+  "L5": "deployed_with"
+}

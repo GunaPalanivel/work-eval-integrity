@@ -1,0 +1,13 @@
+{
+  "build": "identity-desk-2307",
+  "components": [
+    {"name": "padlib", "ecosystem": "npm", "version": "1.2.3"},
+    {"name": "padlib", "ecosystem": "npm", "version": "1.2.9"},
+    {"name": "padlib", "ecosystem": "npm", "version": "1.2.10"},
+    {"name": "padlib", "ecosystem": "npm", "version": "3.0.0"},
+    {"name": "padlib", "ecosystem": "PyPI", "version": "1.2.3"},
+    {"name": "duallib", "ecosystem": "npm", "version": "1.0.0"},
+    {"name": "duallib", "ecosystem": "PyPI", "version": "1.0.0"},
+    {"name": "alphadual", "ecosystem": "npm", "version": "1.0.0"}
+  ]
+}

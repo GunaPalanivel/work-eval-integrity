@@ -1,0 +1,8 @@
+{
+  "build": "collision-desk-2306",
+  "components": [
+    {"name": "sharedlib", "ecosystem": "npm", "version": "1.2.3"},
+    {"name": "sharedlib", "ecosystem": "PyPI", "version": "9.9.9"},
+    {"name": "otherlib", "ecosystem": "npm", "version": "0.1.0"}
+  ]
+}

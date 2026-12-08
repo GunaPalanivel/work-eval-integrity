@@ -1,0 +1,5 @@
+{"id":"pub-001","messages":[{"role":"user","content":"Convert alert A17 to the routing code."},{"role":"assistant","content":"ROUTE_A17"}]}
+{"id":"pub-002","messages":[{"role":"user","content":"Classify ticket B04."},{"role":"assistant","content":"BILLING_LOW"}]}
+{"id":"pub-003","messages":[{"role":"user","content":"What label applies to sensor drift incident C9?"},{"role":"assistant","content":"OPS_SENSOR"}]}
+{"id":"pub-004","messages":[{"role":"user","content":"Normalize queue q7."},{"role":"assistant","content":"QUEUE_Q7"}]}
+{"id":"pub-005","messages":[{"role":"user","content":"Check status."},{"role":"assistant","content":"STATUS_OK"},{"role":"assistant","content":"CONFIRMED"}]}

@@ -1,0 +1,7 @@
+libcore==1.2.0
+libutil==1.3.5
+stress_parent_a==1.0.0
+stress_parent_b==1.0.0
+stress_parent_c==1.0.0
+stress_parent_d==1.0.0
+stress_parent_e==1.0.0

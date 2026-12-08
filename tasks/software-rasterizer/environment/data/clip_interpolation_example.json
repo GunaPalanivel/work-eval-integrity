@@ -1,0 +1,28 @@
+{
+  "purpose": "layout_reference_only",
+  "verifiable": false,
+  "description": "Fan triangulation after a boundary pass on one triangle (layout only). Numeric values are illustrative and are NOT used by the verifier.",
+  "boundary_index": 4,
+  "input_triangle": {
+    "clip_vertices": [
+      [0.42, 0.18, -0.31, 0.85],
+      [-0.12, 0.05, 0.22, 1.15],
+      [0.08, -0.11, -0.44, 0.92]
+    ],
+    "uvs": [
+      [0.12, 0.88],
+      [0.45, 0.62],
+      [0.71, 0.33]
+    ]
+  },
+  "output_fan": {
+    "vertex_count": 4,
+    "note": "One new intersect vertex is inserted on the cut edge; fan from pivot vertex."
+  },
+  "cut_vertex": {
+    "intersect_parameter_t": 0.37,
+    "clip_position": [0.18, 0.02, -0.08, 1.02],
+    "uv": [0.28, 0.74],
+    "comment": "New cut vertex; UV carry follows render_spec clip_uv_carry."
+  }
+}

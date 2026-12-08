@@ -1,0 +1,56 @@
+{
+  "accruals": [
+    {
+      "trade_id": "H1",
+      "accrued_interest": "11250.000000"
+    },
+    {
+      "trade_id": "H2",
+      "accrued_interest": "-111.263736"
+    },
+    {
+      "trade_id": "H3",
+      "accrued_interest": "-37.087912"
+    },
+    {
+      "trade_id": "H4",
+      "accrued_interest": "9375.000000"
+    },
+    {
+      "trade_id": "H5",
+      "accrued_interest": "-989.010989"
+    },
+    {
+      "trade_id": "H6",
+      "accrued_interest": "4090.909091"
+    },
+    {
+      "trade_id": "H7",
+      "accrued_interest": "1534.090909"
+    },
+    {
+      "trade_id": "H8",
+      "accrued_interest": "379.076088"
+    },
+    {
+      "trade_id": "H9",
+      "accrued_interest": "947.690217"
+    },
+    {
+      "trade_id": "H10",
+      "accrued_interest": "1326.766304"
+    },
+    {
+      "trade_id": "H11",
+      "accrued_interest": "0.000000"
+    },
+    {
+      "trade_id": "H12",
+      "accrued_interest": "0.000000"
+    },
+    {
+      "trade_id": "H13",
+      "accrued_interest": "0.000000"
+    }
+  ]
+}

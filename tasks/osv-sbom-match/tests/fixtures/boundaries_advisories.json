@@ -1,0 +1,120 @@
+{
+  "advisories": [
+    {
+      "id": "OSV-2305-2001",
+      "summary": "Insecure deserialization in the alpha and beta helpers",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "alpha-lib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"last_affected": "2.0.0"}]}
+          ]
+        },
+        {
+          "package": {"ecosystem": "npm", "name": "beta-lib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"last_affected": "2.0.0"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-2305-2002",
+      "summary": "Regression reintroduced the signature bypass in a later series",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "gamma-lib"},
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {"introduced": "1.0.0"},
+                {"fixed": "1.2.0"},
+                {"introduced": "2.0.0"},
+                {"fixed": "2.5.0"}
+              ]
+            }
+          ]
+        },
+        {
+          "package": {"ecosystem": "npm", "name": "delta-lib"},
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {"introduced": "1.0.0"},
+                {"fixed": "1.2.0"},
+                {"introduced": "2.0.0"},
+                {"fixed": "2.5.0"}
+              ]
+            }
+          ]
+        },
+        {
+          "package": {"ecosystem": "npm", "name": "epsilon-lib"},
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {"introduced": "1.0.0"},
+                {"fixed": "1.2.0"},
+                {"introduced": "2.0.0"},
+                {"fixed": "2.5.0"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-2305-2004",
+      "summary": "Timing side channel in the theta comparison helper",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "theta-lib"},
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {"introduced": "1.0.0"},
+                {"fixed": "1.2.0"},
+                {"introduced": "2.0.0"},
+                {"last_affected": "2.5.0"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-2305-2005",
+      "summary": "Improper input validation in the iota parser",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "iota-lib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"fixed": "1.2.0"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OSV-2305-2006",
+      "summary": "Unbounded read in the kappa and lambda helpers",
+      "affected": [
+        {
+          "package": {"ecosystem": "npm", "name": "kappa-lib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"limit": "2.0.0"}]}
+          ]
+        },
+        {
+          "package": {"ecosystem": "npm", "name": "lambda-lib"},
+          "ranges": [
+            {"type": "ECOSYSTEM", "events": [{"introduced": "1.0.0"}, {"limit": "2.0.0"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

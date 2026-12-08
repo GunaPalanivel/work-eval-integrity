@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AuditSnapshotSchema",
+  "gl_account_mapping": {
+    "description": "Valid general_ledger_account categories are 'client_receivable' and 'fee_revenue'. DEBIT and CREDIT legs are assigned per standard double-entry principles based on the sign of the fee_adjustment."
+  },
+  "type": "object",
+  "required": ["snapshot_metadata", "accounts", "journal_adjustments", "verification_history"],
+  "properties": {
+    "snapshot_metadata": {
+      "type": "object",
+      "required": ["total_events_processed", "total_journal_legs", "reconciliation_status"],
+      "properties": {
+        "total_events_processed": { "type": "integer" },
+        "total_journal_legs": { "type": "integer" },
+        "reconciliation_status": { "type": "string" }
+      }
+    },
+    "accounts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["account_id", "current_status", "total_debits", "total_credits", "net_balance"],
+        "properties": {
+          "account_id": { "type": "string" },
+          "current_status": { "type": "string" },
+          "total_debits": { "type": "number" },
+          "total_credits": { "type": "number" },
+          "net_balance": { "type": "number" }
+        }
+      }
+    },
+    "journal_adjustments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["event_id", "timestamp_ms", "sequence_number", "account_id", "general_ledger_account", "leg_type", "amount"],
+        "properties": {
+          "event_id": { "type": "string" },
+          "timestamp_ms": { "type": "integer" },
+          "sequence_number": { "type": "integer" },
+          "account_id": { "type": "string" },
+          "general_ledger_account": { "type": "string" },
+          "leg_type": { "type": "string", "enum": ["DEBIT", "CREDIT"] },
+          "amount": { "type": "number" }
+        }
+      }
+    },
+    "verification_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["event_id", "account_id", "timestamp_ms", "sequence_number", "old_status", "new_status", "audit_status"],
+        "properties": {
+          "event_id": { "type": "string" },
+          "account_id": { "type": "string" },
+          "timestamp_ms": { "type": "integer" },
+          "sequence_number": { "type": "integer" },
+          "old_status": { "type": "string" },
+          "new_status": { "type": "string" },
+          "audit_status": { "type": "string", "enum": ["VERIFIED"] }
+        }
+      }
+    }
+  }
+}

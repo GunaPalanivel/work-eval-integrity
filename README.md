@@ -1,6 +1,8 @@
 # Work Eval Integrity
 
-Work Eval Integrity is a Harbor dataset of twelve agent tasks. The author reports that all twelve final source revisions passed the original hosted review pipeline. This repository distributes the existing task packages. The hosted pipeline and its full run records are no longer available for replay here. See [the review protocol and evidence limits](docs/acceptance.md).
+Work Eval Integrity is a Harbor dataset of twelve agent tasks. The baseline packages are available now. The release is in progress, and local checks will be recorded as they run.
+
+The author reports that all twelve final source revisions passed the original hosted review pipeline. The hosted pipeline and its full run records are no longer available for replay here. See [the review protocol and evidence limits](docs/acceptance.md).
 
 ## Tasks
 

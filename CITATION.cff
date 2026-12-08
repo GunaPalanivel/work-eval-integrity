@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use Work Eval Integrity, please cite it as below."
 title: "Work Eval Integrity"
 type: dataset
-abstract: "Harbor agent tasks that cleared a shared oracle, nop, and valid-failure difficulty screen."
+abstract: "A Harbor dataset of twelve agent tasks with reference solutions and executable verifiers."
 authors:
   - family-names: Palanivel
     given-names: Guna

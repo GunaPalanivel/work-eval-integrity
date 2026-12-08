@@ -1,6 +1,6 @@
 # Work Eval Integrity
 
-Work Eval Integrity is a Harbor dataset of twelve agent tasks. A task is in the set only when the reference solution scores `1`, doing nothing scores below `1`, and a solver failure counts only when a separate judge calls it the agent's. The full screen is in [docs/acceptance.md](docs/acceptance.md).
+Work Eval Integrity is a Harbor dataset of twelve agent tasks. The author reports that all twelve final source revisions passed the original hosted review pipeline. This repository distributes the existing task packages. The hosted pipeline and its full run records are no longer available for replay here. See [the review protocol and evidence limits](docs/acceptance.md).
 
 ## Tasks
 
@@ -19,16 +19,16 @@ Work Eval Integrity is a Harbor dataset of twelve agent tasks. A task is in the 
 | [pricing-rollout-readout](tasks/pricing-rollout-readout) | Data Science and Reporting | Compute the overall and per-market causal readout for a multi-market pricing-page A/B rollout from raw order and assignment exports. |
 | [item-family-resolver](tasks/item-family-resolver) | Regulated Knowledge Work and Business Operations | Decide whether each stored file may be destroyed by folding holds and retention against the item the file belongs to. |
 
-## Run a task
+## Optional local checks
 
-Install [Harbor](https://harborframework.com/docs), then from this repository:
+The manifest at [tasks/dataset.toml](tasks/dataset.toml) lists the packages for `gunapalanivel/work-eval-integrity`. To try the reference solution and no-op on one task, install [Harbor](https://harborframework.com/docs) and Docker, then run:
 
 ```bash
-harbor run -p tasks/<slug> -a oracle
-harbor run -p tasks/<slug> -a nop
+harbor run -p tasks/fix-gae-bootstrap -a oracle
+harbor run -p tasks/fix-gae-bootstrap -a nop
 ```
 
-Oracle must report reward `1`. Nop must report reward below `1`. The dataset id is `gunapalanivel/work-eval-integrity` in [tasks/dataset.toml](tasks/dataset.toml).
+These controls do not use a paid model or reproduce hosted review. The expected rewards are `1` for the reference solution and below `1` for the no-op. An execution error or missing reward is not a no-op pass.
 
 ## Citation
 
